@@ -1,8 +1,8 @@
 window.COIN_SCOPE_SYMBOL_CACHE = {
-  "generatedAt": "2026-11-22T10:39:27+00:00",
+  "generatedAt": "2026-11-29T11:25:36+00:00",
   "source": "tradingview-symbol-search",
   "seedCount": 74,
-  "itemCount": 2253,
+  "itemCount": 2255,
   "items": [
     {
       "symbol": "BINANCE:BTCUSDT.P",
@@ -15156,6 +15156,19 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "XTCOM:NAS100USDT.P",
+      "title": "NAS100USDT.P",
+      "subtitle": "NAS100/USDT PERPETUAL SWAP CONTRACT",
+      "exchangeLabel": "XTCOM",
+      "typeLabel": "swap",
+      "aliases": [
+        "NAS100/USDT PERPETUAL SWAP CONTRACT",
+        "NAS100USDT",
+        "NAS100USDT.P",
+        "XTCOM:NAS100USDT.P"
+      ]
+    },
+    {
       "symbol": "BLACKBULLMARKETS:NAS100",
       "title": "NAS100",
       "subtitle": "NAS100 Index (Cash)",
@@ -15640,54 +15653,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "ASX:NDXKOD",
-      "title": "NDXKOD",
-      "subtitle": "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-      "exchangeLabel": "ASX",
-      "typeLabel": "warrant",
-      "aliases": [
-        "ASX:NDXKOD",
-        "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-        "NDXKOD"
-      ]
-    },
-    {
-      "symbol": "ASX:NDXKOE",
-      "title": "NDXKOE",
-      "subtitle": "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-      "exchangeLabel": "ASX",
-      "typeLabel": "warrant",
-      "aliases": [
-        "ASX:NDXKOE",
-        "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-        "NDXKOE"
-      ]
-    },
-    {
-      "symbol": "ASX:NDXKOF",
-      "title": "NDXKOF",
-      "subtitle": "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-      "exchangeLabel": "ASX",
-      "typeLabel": "warrant",
-      "aliases": [
-        "ASX:NDXKOF",
-        "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-        "NDXKOF"
-      ]
-    },
-    {
-      "symbol": "ASX:NDXKOV",
-      "title": "NDXKOV",
-      "subtitle": "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-      "exchangeLabel": "ASX",
-      "typeLabel": "warrant",
-      "aliases": [
-        "ASX:NDXKOV",
-        "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
-        "NDXKOV"
-      ]
-    },
-    {
       "symbol": "ASX:NDXKOW",
       "title": "NDXKOW",
       "subtitle": "Citigroup Global Markets Australia Pty Ltd Warrant 2026-30.12.39 on Nasdaq 100 E-Mini",
@@ -15834,60 +15799,60 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
     {
       "symbol": "CHIXAU:NDXMCA",
       "title": "NDXMCA",
-      "subtitle": "Citiwarrants 22898.2848 NDX Mini Long",
+      "subtitle": "Citiwarrants 22919.5918 NDX Mini Long",
       "exchangeLabel": "CHIXAU",
       "typeLabel": "warrant",
       "aliases": [
         "CHIXAU:NDXMCA",
-        "Citiwarrants 22898.2848 NDX Mini Long",
+        "Citiwarrants 22919.5918 NDX Mini Long",
         "NDXMCA"
       ]
     },
     {
       "symbol": "CHIXAU:NDXMCT",
       "title": "NDXMCT",
-      "subtitle": "Citiwarrants 35669.9749 NDX Mini Short",
+      "subtitle": "Citiwarrants 35636.8102 NDX Mini Short",
       "exchangeLabel": "CHIXAU",
       "typeLabel": "warrant",
       "aliases": [
         "CHIXAU:NDXMCT",
-        "Citiwarrants 35669.9749 NDX Mini Short",
+        "Citiwarrants 35636.8102 NDX Mini Short",
         "NDXMCT"
       ]
     },
     {
       "symbol": "CHIXAU:NDXMCV",
       "title": "NDXMCV",
-      "subtitle": "Citiwarrants 34774.5514 NDX Mini Short",
+      "subtitle": "Citiwarrants 34742.2192 NDX Mini Short",
       "exchangeLabel": "CHIXAU",
       "typeLabel": "warrant",
       "aliases": [
         "CHIXAU:NDXMCV",
-        "Citiwarrants 34774.5514 NDX Mini Short",
+        "Citiwarrants 34742.2192 NDX Mini Short",
         "NDXMCV"
       ]
     },
     {
       "symbol": "CHIXAU:NDXMCX",
       "title": "NDXMCX",
-      "subtitle": "Citiwarrants 34095.2573 NDX Mini Short",
+      "subtitle": "Citiwarrants 34063.5566 NDX Mini Short",
       "exchangeLabel": "CHIXAU",
       "typeLabel": "warrant",
       "aliases": [
         "CHIXAU:NDXMCX",
-        "Citiwarrants 34095.2573 NDX Mini Short",
+        "Citiwarrants 34063.5566 NDX Mini Short",
         "NDXMCX"
       ]
     },
     {
       "symbol": "CHIXAU:NDXMCY",
       "title": "NDXMCY",
-      "subtitle": "Citiwarrants 33546.5008 NDX Mini Short",
+      "subtitle": "Citiwarrants 33515.3104 NDX Mini Short",
       "exchangeLabel": "CHIXAU",
       "typeLabel": "warrant",
       "aliases": [
         "CHIXAU:NDXMCY",
-        "Citiwarrants 33546.5008 NDX Mini Short",
+        "Citiwarrants 33515.3104 NDX Mini Short",
         "NDXMCY"
       ]
     },
@@ -16045,6 +16010,54 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "INTOTHEBLOCK:NDX_AVGTX",
         "Indexed Finance: Mean transaction value for a crypto-asset on any given day",
         "NDX_AVGTX"
+      ]
+    },
+    {
+      "symbol": "INTOTHEBLOCK:NDX_AVGTXUSD",
+      "title": "NDX_AVGTXUSD",
+      "subtitle": "Indexed Finance: Mean transaction value for a crypto-asset in USD on any given day",
+      "exchangeLabel": "INTOTHEBLOCK",
+      "typeLabel": "fundamental",
+      "aliases": [
+        "INTOTHEBLOCK:NDX_AVGTXUSD",
+        "Indexed Finance: Mean transaction value for a crypto-asset in USD on any given day",
+        "NDX_AVGTXUSD"
+      ]
+    },
+    {
+      "symbol": "INTOTHEBLOCK:NDX_BEARSCOUNT",
+      "title": "NDX_BEARSCOUNT",
+      "subtitle": "Indexed Finance: The number of addresses that sold more than 1% of total amount volume traded",
+      "exchangeLabel": "INTOTHEBLOCK",
+      "typeLabel": "fundamental",
+      "aliases": [
+        "INTOTHEBLOCK:NDX_BEARSCOUNT",
+        "Indexed Finance: The number of addresses that sold more than 1% of total amount volume traded",
+        "NDX_BEARSCOUNT"
+      ]
+    },
+    {
+      "symbol": "INTOTHEBLOCK:NDX_BEARSVOLUME",
+      "title": "NDX_BEARSVOLUME",
+      "subtitle": "Indexed Finance: The amount of tokens sold by Bears",
+      "exchangeLabel": "INTOTHEBLOCK",
+      "typeLabel": "fundamental",
+      "aliases": [
+        "INTOTHEBLOCK:NDX_BEARSVOLUME",
+        "Indexed Finance: The amount of tokens sold by Bears",
+        "NDX_BEARSVOLUME"
+      ]
+    },
+    {
+      "symbol": "INTOTHEBLOCK:NDX_BTCCORRELATION30",
+      "title": "NDX_BTCCORRELATION30",
+      "subtitle": "Indexed Finance: Price correlation between the token and Bitcoin for last 30 days",
+      "exchangeLabel": "INTOTHEBLOCK",
+      "typeLabel": "fundamental",
+      "aliases": [
+        "INTOTHEBLOCK:NDX_BTCCORRELATION30",
+        "Indexed Finance: Price correlation between the token and Bitcoin for last 30 days",
+        "NDX_BTCCORRELATION30"
       ]
     },
     {
@@ -16497,6 +16510,18 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "FWB:US50050HAW6",
+      "title": "US50050HAW6",
+      "subtitle": "Kookmin Bank /Old/ 5.375% 08-MAY-2027 RegS",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US50050HAW6",
+        "Kookmin Bank /Old/ 5.375% 08-MAY-2027 RegS",
+        "US50050HAW6"
+      ]
+    },
+    {
       "symbol": "FWB:US50050HAX4",
       "title": "US50050HAX4",
       "subtitle": "Kookmin Bank /Old/ 5.25% 08-MAY-2029 RegS",
@@ -16533,6 +16558,18 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "FWB:US500630DU9",
+      "title": "US500630DU9",
+      "subtitle": "Korea Development Bank 4.25% 08-SEP-2032",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US500630DU9",
+        "Korea Development Bank 4.25% 08-SEP-2032",
+        "US500630DU9"
+      ]
+    },
+    {
       "symbol": "FWB:US500631AH9",
       "title": "US500631AH9",
       "subtitle": "Korea Electric Power Corporation 7.0% 01-FEB-2027",
@@ -16542,6 +16579,66 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "FWB:US500631AH9",
         "Korea Electric Power Corporation 7.0% 01-FEB-2027",
         "US500631AH9"
+      ]
+    },
+    {
+      "symbol": "FWB:US500631AW6",
+      "title": "US500631AW6",
+      "subtitle": "Korea Electric Power Corporation 4.0% 14-JUN-2027 144A",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US500631AW6",
+        "Korea Electric Power Corporation 4.0% 14-JUN-2027 144A",
+        "US500631AW6"
+      ]
+    },
+    {
+      "symbol": "FWB:US500631AY2",
+      "title": "US500631AY2",
+      "subtitle": "Korea Electric Power Corporation 5.5% 06-APR-2028 144A",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US500631AY2",
+        "Korea Electric Power Corporation 5.5% 06-APR-2028 144A",
+        "US500631AY2"
+      ]
+    },
+    {
+      "symbol": "FWB:US50064FAL8",
+      "title": "US50064FAL8",
+      "subtitle": "Government of South Korea 4.125% 10-JUN-2044",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US50064FAL8",
+        "Government of South Korea 4.125% 10-JUN-2044",
+        "US50064FAL8"
+      ]
+    },
+    {
+      "symbol": "FWB:US50064FAM6",
+      "title": "US50064FAM6",
+      "subtitle": "Government of South Korea 2.75% 19-JAN-2027",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US50064FAM6",
+        "Government of South Korea 2.75% 19-JAN-2027",
+        "US50064FAM6"
+      ]
+    },
+    {
+      "symbol": "FWB:US50064FAN4",
+      "title": "US50064FAN4",
+      "subtitle": "Government of South Korea 3.875% 20-SEP-2048",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US50064FAN4",
+        "Government of South Korea 3.875% 20-SEP-2048",
+        "US50064FAN4"
       ]
     },
     {
@@ -16557,6 +16654,30 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "FWB:US50064FAQ7",
+      "title": "US50064FAQ7",
+      "subtitle": "Government of South Korea 2.5% 19-JUN-2029",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US50064FAQ7",
+        "Government of South Korea 2.5% 19-JUN-2029",
+        "US50064FAQ7"
+      ]
+    },
+    {
+      "symbol": "FWB:US50064FAS3",
+      "title": "US50064FAS3",
+      "subtitle": "Government of South Korea 1.0% 16-SEP-2030",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "FWB:US50064FAS3",
+        "Government of South Korea 1.0% 16-SEP-2030",
+        "US50064FAS3"
+      ]
+    },
+    {
       "symbol": "FWB:US50064FAU8",
       "title": "US50064FAU8",
       "subtitle": "Government of South Korea 1.75% 15-OCT-2031",
@@ -16569,99 +16690,39 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "FWB:US50066CAT6",
-      "title": "US50066CAT6",
-      "subtitle": "Korea Gas Corporation 3.875% 13-JUL-2027 RegS",
+      "symbol": "FWB:US50064FAX2",
+      "title": "US50064FAX2",
+      "subtitle": "Government of South Korea 4.5% 03-JUL-2029",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "FWB:US50066CAT6",
-        "Korea Gas Corporation 3.875% 13-JUL-2027 RegS",
-        "US50066CAT6"
+        "FWB:US50064FAX2",
+        "Government of South Korea 4.5% 03-JUL-2029",
+        "US50064FAX2"
       ]
     },
     {
-      "symbol": "FWB:US500769BQ6",
-      "title": "US500769BQ6",
-      "subtitle": "KfW 4.7% 02-JUN-2037",
+      "symbol": "FWB:US50065RAZ0",
+      "title": "US50065RAZ0",
+      "subtitle": "Korea Housing Finance Corporation 3.875% 15-JAN-2031 144A",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "FWB:US500769BQ6",
-        "KfW 4.7% 02-JUN-2037",
-        "US500769BQ6"
+        "FWB:US50065RAZ0",
+        "Korea Housing Finance Corporation 3.875% 15-JAN-2031 144A",
+        "US50065RAZ0"
       ]
     },
     {
-      "symbol": "FWB:US500769BR4",
-      "title": "US500769BR4",
-      "subtitle": "KfW 0.0% 18-APR-2036",
+      "symbol": "FWB:US500769KC7",
+      "title": "US500769KC7",
+      "subtitle": "KfW 4.0% 15-MAR-2029",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "FWB:US500769BR4",
-        "KfW 0.0% 18-APR-2036",
-        "US500769BR4"
-      ]
-    },
-    {
-      "symbol": "FWB:US500769CG7",
-      "title": "US500769CG7",
-      "subtitle": "KfW 2.6% 20-JUN-2037",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US500769CG7",
-        "KfW 2.6% 20-JUN-2037",
-        "US500769CG7"
-      ]
-    },
-    {
-      "symbol": "FWB:US500769HS6",
-      "title": "US500769HS6",
-      "subtitle": "KfW 2.875% 03-APR-2028",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US500769HS6",
-        "KfW 2.875% 03-APR-2028",
-        "US500769HS6"
-      ]
-    },
-    {
-      "symbol": "FWB:US500769JY1",
-      "title": "US500769JY1",
-      "subtitle": "KfW 4.125% 15-JUL-2033",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US500769JY1",
-        "KfW 4.125% 15-JUL-2033",
-        "US500769JY1"
-      ]
-    },
-    {
-      "symbol": "FWB:US500769KJ2",
-      "title": "US500769KJ2",
-      "subtitle": "KfW 3.875% 15-MAY-2028",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US500769KJ2",
-        "KfW 3.875% 15-MAY-2028",
-        "US500769KJ2"
-      ]
-    },
-    {
-      "symbol": "FWB:US500769KK9",
-      "title": "US500769KK9",
-      "subtitle": "KfW 3.75% 15-JUL-2030",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US500769KK9",
-        "KfW 3.75% 15-JUL-2030",
-        "US500769KK9"
+        "FWB:US500769KC7",
+        "KfW 4.0% 15-MAR-2029",
+        "US500769KC7"
       ]
     },
     {
@@ -16674,54 +16735,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "FWB:US500769KP8",
         "KfW 3.5% 15-MAY-2029",
         "US500769KP8"
-      ]
-    },
-    {
-      "symbol": "FWB:US500769KR4",
-      "title": "US500769KR4",
-      "subtitle": "KfW 4.25% 30-JUL-2029",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US500769KR4",
-        "KfW 4.25% 30-JUL-2029",
-        "US500769KR4"
-      ]
-    },
-    {
-      "symbol": "FWB:US500769KS2",
-      "title": "US500769KS2",
-      "subtitle": "KfW 4.375% 15-AUG-2033",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US500769KS2",
-        "KfW 4.375% 15-AUG-2033",
-        "US500769KS2"
-      ]
-    },
-    {
-      "symbol": "FWB:US50076QAE6",
-      "title": "US50076QAE6",
-      "subtitle": "Kraft Heinz Foods Co. 5.0% 04-JUN-2042",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US50076QAE6",
-        "Kraft Heinz Foods Co. 5.0% 04-JUN-2042",
-        "US50076QAE6"
-      ]
-    },
-    {
-      "symbol": "FWB:US50077LAT3",
-      "title": "US50077LAT3",
-      "subtitle": "Kraft Heinz Foods Co. 4.625% 30-JAN-2029",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "FWB:US50077LAT3",
-        "Kraft Heinz Foods Co. 4.625% 30-JAN-2029",
-        "US50077LAT3"
       ]
     },
     {
@@ -17068,18 +17081,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "GATEIO:SPXUSDT",
-      "title": "SPXUSDT",
-      "subtitle": "SPX6900/Tether",
-      "exchangeLabel": "Gate.io",
-      "typeLabel": "spot",
-      "aliases": [
-        "GATEIO:SPXUSDT",
-        "SPX6900/Tether",
-        "SPXUSDT"
-      ]
-    },
-    {
       "symbol": "BITGET:SPXUSDT.P",
       "title": "SPXUSDT.P",
       "subtitle": "SPXUSDTPERP PERPETUAL MIX CONTRACT",
@@ -17215,6 +17216,18 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "AMEX:SPXU",
+      "title": "SPXU",
+      "subtitle": "ProShares UltraPro Short S&P500",
+      "exchangeLabel": "AMEX",
+      "typeLabel": "fund",
+      "aliases": [
+        "AMEX:SPXU",
+        "ProShares UltraPro Short S&P500",
+        "SPXU"
+      ]
+    },
+    {
       "symbol": "OANDA:US30USD",
       "title": "US30USD",
       "subtitle": "US Wall St 30",
@@ -17330,12 +17343,12 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
     {
       "symbol": "CMCMARKETS:US30",
       "title": "US30",
-      "subtitle": "US 30 - Cash",
+      "subtitle": "US 30",
       "exchangeLabel": "CMCMARKETS",
-      "typeLabel": "index",
+      "typeLabel": "futures",
       "aliases": [
         "CMCMARKETS:US30",
-        "US 30 - Cash",
+        "US 30",
         "US30"
       ]
     },
@@ -17591,87 +17604,51 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "FWB:US3027XAR1",
-      "title": "US3027XAR1",
-      "subtitle": "American Tower Corporation 3.6% 15-JAN-2028",
+      "symbol": "FWB:US3040WAP0",
+      "title": "US3040WAP0",
+      "subtitle": "American Water Capital Corp. 4.0% 01-DEC-2046",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "American Tower Corporation 3.6% 15-JAN-2028",
-        "FWB:US3027XAR1",
-        "US3027XAR1"
+        "American Water Capital Corp. 4.0% 01-DEC-2046",
+        "FWB:US3040WAP0",
+        "US3040WAP0"
       ]
     },
     {
-      "symbol": "FWB:US3027XAX8",
-      "title": "US3027XAX8",
-      "subtitle": "American Tower Corporation 2.75% 15-JAN-2027",
+      "symbol": "FWB:US3040WAR6",
+      "title": "US3040WAR6",
+      "subtitle": "American Water Capital Corp. 3.75% 01-SEP-2047",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "American Tower Corporation 2.75% 15-JAN-2027",
-        "FWB:US3027XAX8",
-        "US3027XAX8"
+        "American Water Capital Corp. 3.75% 01-SEP-2047",
+        "FWB:US3040WAR6",
+        "US3040WAR6"
       ]
     },
     {
-      "symbol": "FWB:US3027XBZ2",
-      "title": "US3027XBZ2",
-      "subtitle": "American Tower Corporation 5.65% 15-MAR-2033",
+      "symbol": "FWB:US3040WBA2",
+      "title": "US3040WBA2",
+      "subtitle": "American Water Capital Corp. 4.45% 01-JUN-2032",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "American Tower Corporation 5.65% 15-MAR-2033",
-        "FWB:US3027XBZ2",
-        "US3027XBZ2"
+        "American Water Capital Corp. 4.45% 01-JUN-2032",
+        "FWB:US3040WBA2",
+        "US3040WBA2"
       ]
     },
     {
-      "symbol": "FWB:US3027XCN8",
-      "title": "US3027XCN8",
-      "subtitle": "American Tower Corporation 4.9% 15-MAR-2030",
+      "symbol": "FWB:US3040WBD6",
+      "title": "US3040WBD6",
+      "subtitle": "American Water Capital Corp. 5.15% 01-MAR-2034",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "American Tower Corporation 4.9% 15-MAR-2030",
-        "FWB:US3027XCN8",
-        "US3027XCN8"
-      ]
-    },
-    {
-      "symbol": "FWB:US3040WAU9",
-      "title": "US3040WAU9",
-      "subtitle": "American Water Capital Corp. 3.45% 01-JUN-2029",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "American Water Capital Corp. 3.45% 01-JUN-2029",
-        "FWB:US3040WAU9",
-        "US3040WAU9"
-      ]
-    },
-    {
-      "symbol": "FWB:US3040WAX3",
-      "title": "US3040WAX3",
-      "subtitle": "American Water Capital Corp. 3.45% 01-MAY-2050",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "American Water Capital Corp. 3.45% 01-MAY-2050",
-        "FWB:US3040WAX3",
-        "US3040WAX3"
-      ]
-    },
-    {
-      "symbol": "FWB:US3040WAY1",
-      "title": "US3040WAY1",
-      "subtitle": "American Water Capital Corp. 2.3% 01-JUN-2031",
-      "exchangeLabel": "FWB",
-      "typeLabel": "bond",
-      "aliases": [
-        "American Water Capital Corp. 2.3% 01-JUN-2031",
-        "FWB:US3040WAY1",
-        "US3040WAY1"
+        "American Water Capital Corp. 5.15% 01-MAR-2034",
+        "FWB:US3040WBD6",
+        "US3040WBD6"
       ]
     },
     {
@@ -17687,39 +17664,63 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "FWB:US3073EAR6",
-      "title": "US3073EAR6",
-      "subtitle": "Cencora, Inc. 2.8% 15-MAY-2030",
+      "symbol": "FWB:US3040WBH7",
+      "title": "US3040WBH7",
+      "subtitle": "American Water Capital Corp. 5.2% 01-APR-2036",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "Cencora, Inc. 2.8% 15-MAY-2030",
-        "FWB:US3073EAR6",
-        "US3073EAR6"
+        "American Water Capital Corp. 5.2% 01-APR-2036",
+        "FWB:US3040WBH7",
+        "US3040WBH7"
       ]
     },
     {
-      "symbol": "FWB:US3073EAW5",
-      "title": "US3073EAW5",
-      "subtitle": "Cencora, Inc. 4.85% 15-DEC-2029",
+      "symbol": "FWB:US3040WBJ3",
+      "title": "US3040WBJ3",
+      "subtitle": "American Water Capital Corp. 4.625% 01-JUN-2029",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "Cencora, Inc. 4.85% 15-DEC-2029",
-        "FWB:US3073EAW5",
-        "US3073EAW5"
+        "American Water Capital Corp. 4.625% 01-JUN-2029",
+        "FWB:US3040WBJ3",
+        "US3040WBJ3"
       ]
     },
     {
-      "symbol": "FWB:US3073EBC8",
-      "title": "US3073EBC8",
-      "subtitle": "Cencora, Inc. 3.95% 13-FEB-2029",
+      "symbol": "FWB:US3063UAA9",
+      "title": "US3063UAA9",
+      "subtitle": "Americold Realty Operating Partnership LP 5.409% 12-SEP-2034",
       "exchangeLabel": "FWB",
       "typeLabel": "bond",
       "aliases": [
-        "Cencora, Inc. 3.95% 13-FEB-2029",
-        "FWB:US3073EBC8",
-        "US3073EBC8"
+        "Americold Realty Operating Partnership LP 5.409% 12-SEP-2034",
+        "FWB:US3063UAA9",
+        "US3063UAA9"
+      ]
+    },
+    {
+      "symbol": "FWB:US3073EAY1",
+      "title": "US3073EAY1",
+      "subtitle": "Cencora, Inc. 5.15% 15-FEB-2035",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "Cencora, Inc. 5.15% 15-FEB-2035",
+        "FWB:US3073EAY1",
+        "US3073EAY1"
+      ]
+    },
+    {
+      "symbol": "FWB:US3073EBB0",
+      "title": "US3073EBB0",
+      "subtitle": "Cencora, Inc. 4.25% 15-NOV-2030",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "Cencora, Inc. 4.25% 15-NOV-2030",
+        "FWB:US3073EBB0",
+        "US3073EBB0"
       ]
     },
     {
@@ -17732,6 +17733,30 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "Cencora, Inc. 4.6% 13-FEB-2033",
         "FWB:US3073EBD6",
         "US3073EBD6"
+      ]
+    },
+    {
+      "symbol": "FWB:US3073EBE4",
+      "title": "US3073EBE4",
+      "subtitle": "Cencora, Inc. 4.9% 13-FEB-2036",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "Cencora, Inc. 4.9% 13-FEB-2036",
+        "FWB:US3073EBE4",
+        "US3073EBE4"
+      ]
+    },
+    {
+      "symbol": "FWB:US3073EBF1",
+      "title": "US3073EBF1",
+      "subtitle": "Cencora, Inc. 5.65% 13-FEB-2056",
+      "exchangeLabel": "FWB",
+      "typeLabel": "bond",
+      "aliases": [
+        "Cencora, Inc. 5.65% 13-FEB-2056",
+        "FWB:US3073EBF1",
+        "US3073EBF1"
       ]
     },
     {
@@ -18546,13 +18571,13 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
     {
       "symbol": "FPMARKETS:VIX",
       "title": "VIX",
-      "subtitle": "Volatility Index VXX6 Exp 16/11/2026 23:59",
+      "subtitle": "Volatility Index VXZ6 Exp 09/12/2026 23:59",
       "exchangeLabel": "FPMARKETS",
       "typeLabel": "index",
       "aliases": [
         "FPMARKETS:VIX",
         "VIX",
-        "Volatility Index VXX6 Exp 16/11/2026 23:59"
+        "Volatility Index VXZ6 Exp 09/12/2026 23:59"
       ]
     },
     {
@@ -18868,6 +18893,18 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "FINRA:VIXX.AG",
+      "title": "VIXX.AG",
+      "subtitle": "VICTORY FAITH FELLOWSHIP SPOKANE VY WASH 7% 01-JUL-2031",
+      "exchangeLabel": "FINRA",
+      "typeLabel": "bond",
+      "aliases": [
+        "FINRA:VIXX.AG",
+        "VICTORY FAITH FELLOWSHIP SPOKANE VY WASH 7% 01-JUL-2031",
+        "VIXX.AG"
+      ]
+    },
+    {
       "symbol": "FRED:VIXCLS",
       "title": "VIXCLS",
       "subtitle": "CBOE Volatility Index: VIX",
@@ -18925,18 +18962,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "HAN:VIXL",
         "VIXL",
         "WisdomTree S&P 500 VIX ShortTerm Futures 2.25x Daily Leveraged"
-      ]
-    },
-    {
-      "symbol": "LSE:VIX2",
-      "title": "VIX2",
-      "subtitle": "Leverage Shares 2.25x Long VIX Short-Term Futures ETC",
-      "exchangeLabel": "LSE",
-      "typeLabel": "fund",
-      "aliases": [
-        "LSE:VIX2",
-        "Leverage Shares 2.25x Long VIX Short-Term Futures ETC",
-        "VIX2"
       ]
     },
     {
@@ -20587,7 +20612,7 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       "title": "GBPUSD",
       "subtitle": "British Pound Sterling / United States Dollar",
       "exchangeLabel": "CMCMARKETS",
-      "typeLabel": "futures",
+      "typeLabel": "forex",
       "aliases": [
         "British Pound Sterling / United States Dollar",
         "CMCMARKETS:GBPUSD",
@@ -22951,7 +22976,7 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       "title": "NZDUSD",
       "subtitle": "New Zealand Dollar / United States Dollar",
       "exchangeLabel": "CMCMARKETS",
-      "typeLabel": "forex",
+      "typeLabel": "futures",
       "aliases": [
         "CMCMARKETS:NZDUSD",
         "NZDUSD",
@@ -23648,6 +23673,30 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "BCS:AAPLCL0",
+      "title": "AAPLCL0",
+      "subtitle": "Apple Inc.",
+      "exchangeLabel": "BCS",
+      "typeLabel": "stock",
+      "aliases": [
+        "AAPLCL0",
+        "Apple Inc.",
+        "BCS:AAPLCL0"
+      ]
+    },
+    {
+      "symbol": "BCS:AAPLCL1",
+      "title": "AAPLCL1",
+      "subtitle": "Apple Inc.",
+      "exchangeLabel": "BCS",
+      "typeLabel": "stock",
+      "aliases": [
+        "AAPLCL1",
+        "Apple Inc.",
+        "BCS:AAPLCL1"
+      ]
+    },
+    {
       "symbol": "BINGX:AAPLUSDT.P",
       "title": "AAPLUSDT.P",
       "subtitle": "AAPL/USDT Perpetual Contract",
@@ -23815,30 +23864,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "AAPLON",
         "CRYPTOCAP:AAPLON",
         "Market Cap AAPLON, $"
-      ]
-    },
-    {
-      "symbol": "CRYPTOCAP:AAPLON.D",
-      "title": "AAPLON.D",
-      "subtitle": "Market Cap AAPLON Dominance, %",
-      "exchangeLabel": "CRYPTOCAP",
-      "typeLabel": "index",
-      "aliases": [
-        "AAPLON.D",
-        "CRYPTOCAP:AAPLON.D",
-        "Market Cap AAPLON Dominance, %"
-      ]
-    },
-    {
-      "symbol": "CRYPTOCAP:AAPLX",
-      "title": "AAPLX",
-      "subtitle": "Market Cap AAPLX, $",
-      "exchangeLabel": "CRYPTOCAP",
-      "typeLabel": "index",
-      "aliases": [
-        "AAPLX",
-        "CRYPTOCAP:AAPLX",
-        "Market Cap AAPLX, $"
       ]
     },
     {
@@ -24715,30 +24740,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "BCS:NVDACL0",
-      "title": "NVDACL0",
-      "subtitle": "NVIDIA Corporation",
-      "exchangeLabel": "BCS",
-      "typeLabel": "stock",
-      "aliases": [
-        "BCS:NVDACL0",
-        "NVDACL0",
-        "NVIDIA Corporation"
-      ]
-    },
-    {
-      "symbol": "BCS:NVDACL1",
-      "title": "NVDACL1",
-      "subtitle": "NVIDIA Corporation",
-      "exchangeLabel": "BCS",
-      "typeLabel": "stock",
-      "aliases": [
-        "BCS:NVDACL1",
-        "NVDACL1",
-        "NVIDIA Corporation"
-      ]
-    },
-    {
       "symbol": "BINGX:NVDAUSDT.P",
       "title": "NVDAUSDT.P",
       "subtitle": "NVDA/USDT Perpetual Contract",
@@ -24747,6 +24748,19 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       "aliases": [
         "BINGX:NVDAUSDT.P",
         "NVDA/USDT Perpetual Contract",
+        "NVDAUSDT",
+        "NVDAUSDT.P"
+      ]
+    },
+    {
+      "symbol": "BTCC:NVDAUSDT.P",
+      "title": "NVDAUSDT.P",
+      "subtitle": "NVDA vs Tether USD PERPETUAL CONTRACT",
+      "exchangeLabel": "BTCC",
+      "typeLabel": "swap",
+      "aliases": [
+        "BTCC:NVDAUSDT.P",
+        "NVDA vs Tether USD PERPETUAL CONTRACT",
         "NVDAUSDT",
         "NVDAUSDT.P"
       ]
@@ -24761,18 +24775,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "BVL:NVDAUS",
         "NVDAUS",
         "NVIDIA Corporation"
-      ]
-    },
-    {
-      "symbol": "BYMA:NVDA.CI",
-      "title": "NVDA.CI",
-      "subtitle": "NVIDIA Corporation Shs Cert Deposito Arg Repr 0.04166667 Sh",
-      "exchangeLabel": "BYMA",
-      "typeLabel": "dr",
-      "aliases": [
-        "BYMA:NVDA.CI",
-        "NVDA.CI",
-        "NVIDIA Corporation Shs Cert Deposito Arg Repr 0.04166667 Sh"
       ]
     },
     {
@@ -24821,6 +24823,30 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "CBOE:NVDACW",
         "Cboe NVIDIA Call Writing Index",
         "NVDACW"
+      ]
+    },
+    {
+      "symbol": "CBOE:NVDADI",
+      "title": "NVDADI",
+      "subtitle": "Cboe NVIDIA Defined Income Index",
+      "exchangeLabel": "CBOE",
+      "typeLabel": "index",
+      "aliases": [
+        "CBOE:NVDADI",
+        "Cboe NVIDIA Defined Income Index",
+        "NVDADI"
+      ]
+    },
+    {
+      "symbol": "CBOE:NVDAIO",
+      "title": "NVDAIO",
+      "subtitle": "Cboe NVIDIA Income Only Index",
+      "exchangeLabel": "CBOE",
+      "typeLabel": "index",
+      "aliases": [
+        "CBOE:NVDAIO",
+        "Cboe NVIDIA Income Only Index",
+        "NVDAIO"
       ]
     },
     {
@@ -25142,30 +25168,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "BCS:TSLACL0",
-      "title": "TSLACL0",
-      "subtitle": "Tesla, Inc.",
-      "exchangeLabel": "BCS",
-      "typeLabel": "stock",
-      "aliases": [
-        "BCS:TSLACL0",
-        "TSLACL0",
-        "Tesla, Inc."
-      ]
-    },
-    {
-      "symbol": "BCS:TSLACL1",
-      "title": "TSLACL1",
-      "subtitle": "Tesla, Inc.",
-      "exchangeLabel": "BCS",
-      "typeLabel": "stock",
-      "aliases": [
-        "BCS:TSLACL1",
-        "TSLACL1",
-        "Tesla, Inc."
-      ]
-    },
-    {
       "symbol": "BINGX:TSLAUSDT.P",
       "title": "TSLAUSDT.P",
       "subtitle": "TSLA/USDT Perpetual Contract",
@@ -25225,18 +25227,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "BVL:TSLAUS",
         "TSLAUS",
         "Tesla, Inc."
-      ]
-    },
-    {
-      "symbol": "BYMA:TSLA.CI",
-      "title": "TSLA.CI",
-      "subtitle": "Tesla, Inc. Shs Cert Deposito Arg Repr 1/15 Sh",
-      "exchangeLabel": "BYMA",
-      "typeLabel": "dr",
-      "aliases": [
-        "BYMA:TSLA.CI",
-        "TSLA.CI",
-        "Tesla, Inc. Shs Cert Deposito Arg Repr 1/15 Sh"
       ]
     },
     {
@@ -25309,6 +25299,43 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "CBOE:TSLAIO",
         "Cboe Tesla Income Only Index",
         "TSLAIO"
+      ]
+    },
+    {
+      "symbol": "COINBASE:TSLAUSDC.P",
+      "title": "TSLAUSDC.P",
+      "subtitle": "TSLA / USDC PERPETUAL CONTRACT",
+      "exchangeLabel": "COINBASE",
+      "typeLabel": "swap",
+      "aliases": [
+        "COINBASE:TSLAUSDC.P",
+        "TSLA / USDC PERPETUAL CONTRACT",
+        "TSLAUSDC",
+        "TSLAUSDC.P"
+      ]
+    },
+    {
+      "symbol": "CRYPTOCAP:TSLAB",
+      "title": "TSLAB",
+      "subtitle": "Market Cap TSLAB, $",
+      "exchangeLabel": "CRYPTOCAP",
+      "typeLabel": "index",
+      "aliases": [
+        "CRYPTOCAP:TSLAB",
+        "Market Cap TSLAB, $",
+        "TSLAB"
+      ]
+    },
+    {
+      "symbol": "CRYPTOCAP:TSLAB.D",
+      "title": "TSLAB.D",
+      "subtitle": "Market Cap TSLAB Dominance, %",
+      "exchangeLabel": "CRYPTOCAP",
+      "typeLabel": "index",
+      "aliases": [
+        "CRYPTOCAP:TSLAB.D",
+        "Market Cap TSLAB Dominance, %",
+        "TSLAB.D"
       ]
     },
     {
@@ -25718,30 +25745,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "BCS:AMZNCL0",
-      "title": "AMZNCL0",
-      "subtitle": "Amazon.com, Inc.",
-      "exchangeLabel": "BCS",
-      "typeLabel": "stock",
-      "aliases": [
-        "AMZNCL0",
-        "Amazon.com, Inc.",
-        "BCS:AMZNCL0"
-      ]
-    },
-    {
-      "symbol": "BCS:AMZNCL1",
-      "title": "AMZNCL1",
-      "subtitle": "Amazon.com, Inc.",
-      "exchangeLabel": "BCS",
-      "typeLabel": "stock",
-      "aliases": [
-        "AMZNCL1",
-        "Amazon.com, Inc.",
-        "BCS:AMZNCL1"
-      ]
-    },
-    {
       "symbol": "BINGX:AMZNUSDT.P",
       "title": "AMZNUSDT.P",
       "subtitle": "AMZN/USDT Perpetual Contract",
@@ -25803,6 +25806,30 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "AMZNUSDT",
         "AMZNUSDT.P",
         "BYDFI:AMZNUSDT.P"
+      ]
+    },
+    {
+      "symbol": "BYMA:AMZNB",
+      "title": "AMZNB",
+      "subtitle": "Amazon.com, Inc. Shs Cert Deposito Arg Repr 0.00694444 Sh",
+      "exchangeLabel": "BYMA",
+      "typeLabel": "dr",
+      "aliases": [
+        "AMZNB",
+        "Amazon.com, Inc. Shs Cert Deposito Arg Repr 0.00694444 Sh",
+        "BYMA:AMZNB"
+      ]
+    },
+    {
+      "symbol": "BYMA:AMZNC",
+      "title": "AMZNC",
+      "subtitle": "Amazon.com, Inc. Shs Cert Deposito Arg Repr 0.00694444 Sh",
+      "exchangeLabel": "BYMA",
+      "typeLabel": "dr",
+      "aliases": [
+        "AMZNC",
+        "Amazon.com, Inc. Shs Cert Deposito Arg Repr 0.00694444 Sh",
+        "BYMA:AMZNC"
       ]
     },
     {
@@ -26012,12 +26039,12 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
     {
       "symbol": "SET:META",
       "title": "META",
-      "subtitle": "META CORPORATION PCL",
+      "subtitle": "Meta Corporation Public Company Limited",
       "exchangeLabel": "SET",
       "typeLabel": "stock",
       "aliases": [
         "META",
-        "META CORPORATION PCL",
+        "Meta Corporation Public Company Limited",
         "SET:META"
       ]
     },
@@ -26253,30 +26280,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "BSE:METALFUND",
-      "title": "METALFUND",
-      "subtitle": "Mirae Asset Nifty Metal ETF Exchange Traded Fund Units",
-      "exchangeLabel": "BSE",
-      "typeLabel": "fund",
-      "aliases": [
-        "BSE:METALFUND",
-        "METALFUND",
-        "Mirae Asset Nifty Metal ETF Exchange Traded Fund Units"
-      ]
-    },
-    {
-      "symbol": "BSE:METALIETF",
-      "title": "METALIETF",
-      "subtitle": "ICICI Prudential Nifty Metal ETF",
-      "exchangeLabel": "BSE",
-      "typeLabel": "fund",
-      "aliases": [
-        "BSE:METALIETF",
-        "ICICI Prudential Nifty Metal ETF",
-        "METALIETF"
-      ]
-    },
-    {
       "symbol": "BSE:META_RE",
       "title": "META_RE",
       "subtitle": "Bio Green Papers Ltd. Rights 2025-28.04.25 For Shares",
@@ -26286,6 +26289,30 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "BSE:META_RE",
         "Bio Green Papers Ltd. Rights 2025-28.04.25 For Shares",
         "META_RE"
+      ]
+    },
+    {
+      "symbol": "BVL:METAUS",
+      "title": "METAUS",
+      "subtitle": "Meta Platforms Inc Class A",
+      "exchangeLabel": "BVL",
+      "typeLabel": "stock",
+      "aliases": [
+        "BVL:METAUS",
+        "METAUS",
+        "Meta Platforms Inc Class A"
+      ]
+    },
+    {
+      "symbol": "BYMA:META.CI",
+      "title": "META.CI",
+      "subtitle": "Meta Platforms Inc Shs A Cert Deposito Arg Repr 0.041666666 Shs",
+      "exchangeLabel": "BYMA",
+      "typeLabel": "dr",
+      "aliases": [
+        "BYMA:META.CI",
+        "META.CI",
+        "Meta Platforms Inc Shs A Cert Deposito Arg Repr 0.041666666 Shs"
       ]
     },
     {
@@ -26560,18 +26587,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "BCS:GOOGLCL0",
-      "title": "GOOGLCL0",
-      "subtitle": "Alphabet Inc. Class A",
-      "exchangeLabel": "BCS",
-      "typeLabel": "stock",
-      "aliases": [
-        "Alphabet Inc. Class A",
-        "BCS:GOOGLCL0",
-        "GOOGLCL0"
-      ]
-    },
-    {
       "symbol": "BINGX:GOOGLUSDT.P",
       "title": "GOOGLUSDT.P",
       "subtitle": "GOOGL/USDT Perpetual Contract",
@@ -26684,19 +26699,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "COINSWITCH:GOOGLUSDT.P",
-      "title": "GOOGLUSDT.P",
-      "subtitle": "GOOGLE/USD TETHER PERPETUAL SWAP CONTRACT",
-      "exchangeLabel": "COINSWITCH",
-      "typeLabel": "swap",
-      "aliases": [
-        "COINSWITCH:GOOGLUSDT.P",
-        "GOOGLE/USD TETHER PERPETUAL SWAP CONTRACT",
-        "GOOGLUSDT",
-        "GOOGLUSDT.P"
-      ]
-    },
-    {
       "symbol": "CRYPTOCAP:GOOGLB",
       "title": "GOOGLB",
       "subtitle": "Market Cap GOOGLB, $",
@@ -26778,6 +26780,30 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "FINRA:GOOGL_SHORT_VOLUME",
         "GOOGL Short Sale Volume",
         "GOOGL_SHORT_VOLUME"
+      ]
+    },
+    {
+      "symbol": "GLASSNODE:GOOGLX_ACTIVE1Y",
+      "title": "GOOGLX_ACTIVE1Y",
+      "subtitle": "GOOGLX: The percent of circulating supply that has not moved in at least 1 year",
+      "exchangeLabel": "GLASSNODE",
+      "typeLabel": "fundamental",
+      "aliases": [
+        "GLASSNODE:GOOGLX_ACTIVE1Y",
+        "GOOGLX: The percent of circulating supply that has not moved in at least 1 year",
+        "GOOGLX_ACTIVE1Y"
+      ]
+    },
+    {
+      "symbol": "GLASSNODE:GOOGLX_ACTIVEADDRESSES",
+      "title": "GOOGLX_ACTIVEADDRESSES",
+      "subtitle": "GOOGLX: The number of unique addresses that were active either as a sender or receiver",
+      "exchangeLabel": "GLASSNODE",
+      "typeLabel": "fundamental",
+      "aliases": [
+        "GLASSNODE:GOOGLX_ACTIVEADDRESSES",
+        "GOOGLX: The number of unique addresses that were active either as a sender or receiver",
+        "GOOGLX_ACTIVEADDRESSES"
       ]
     },
     {
@@ -27223,6 +27249,19 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
+      "symbol": "OKX:AMDLUSDT.P",
+      "title": "AMDLUSDT.P",
+      "subtitle": "AMDLUSDT Perpetual Swap Contract",
+      "exchangeLabel": "OKX",
+      "typeLabel": "swap",
+      "aliases": [
+        "AMDLUSDT",
+        "AMDLUSDT Perpetual Swap Contract",
+        "AMDLUSDT.P",
+        "OKX:AMDLUSDT.P"
+      ]
+    },
+    {
       "symbol": "OKX:AMDUSD.UM",
       "title": "AMDUSD.UM",
       "subtitle": "AMDUSD UM X-Perp Contract",
@@ -27248,28 +27287,16 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "GATEIO:AMDONUSDT",
-      "title": "AMDONUSDT",
-      "subtitle": "AMD Ondo Tokenized/Tether",
-      "exchangeLabel": "Gate.io",
-      "typeLabel": "spot",
-      "aliases": [
-        "AMD Ondo Tokenized/Tether",
-        "AMDONUSDT",
-        "GATEIO:AMDONUSDT"
-      ]
-    },
-    {
-      "symbol": "GATEIO:AMDUSDT.P",
-      "title": "AMDUSDT.P",
-      "subtitle": "AMD / TETHERUS PERPETUAL CONTRACT",
+      "symbol": "GATEIO:AMDLUSDT.P",
+      "title": "AMDLUSDT.P",
+      "subtitle": "AMDL / TETHERUS PERPETUAL CONTRACT",
       "exchangeLabel": "Gate.io",
       "typeLabel": "swap",
       "aliases": [
-        "AMD / TETHERUS PERPETUAL CONTRACT",
-        "AMDUSDT",
-        "AMDUSDT.P",
-        "GATEIO:AMDUSDT.P"
+        "AMDL / TETHERUS PERPETUAL CONTRACT",
+        "AMDLUSDT",
+        "AMDLUSDT.P",
+        "GATEIO:AMDLUSDT.P"
       ]
     },
     {
@@ -27998,19 +28025,6 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
       ]
     },
     {
-      "symbol": "BITGET:SPYUSDT.P",
-      "title": "SPYUSDT.P",
-      "subtitle": "SPYUSDTPERP PERPETUAL MIX CONTRACT",
-      "exchangeLabel": "Bitget",
-      "typeLabel": "swap",
-      "aliases": [
-        "BITGET:SPYUSDT.P",
-        "SPYUSDT",
-        "SPYUSDT.P",
-        "SPYUSDTPERP PERPETUAL MIX CONTRACT"
-      ]
-    },
-    {
       "symbol": "KUCOIN:SPYUSDT.P",
       "title": "SPYUSDT.P",
       "subtitle": "SPY/Tether Perpetual Contract",
@@ -28252,6 +28266,19 @@ window.COIN_SCOPE_SYMBOL_CACHE = {
         "CFI:SPYV",
         "SPDR Portfolio S&P 500 Value ETF",
         "SPYV"
+      ]
+    },
+    {
+      "symbol": "COINBASE:SPYUSDC.P",
+      "title": "SPYUSDC.P",
+      "subtitle": "SPY / USDC PERPETUAL CONTRACT",
+      "exchangeLabel": "COINBASE",
+      "typeLabel": "swap",
+      "aliases": [
+        "COINBASE:SPYUSDC.P",
+        "SPY / USDC PERPETUAL CONTRACT",
+        "SPYUSDC",
+        "SPYUSDC.P"
       ]
     }
   ]
